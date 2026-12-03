@@ -26,43 +26,51 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Familjen+Grotesk:wght@500;600;700&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="assets/style.css?v=10">
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to the content</a>
 
-<header class="masthead wrap">
-  <a class="flag" href="./" aria-label="Vector Humanities, home">
-    <svg class="solid mark" aria-hidden="true"></svg>
-    <span class="name">Vector<br>Humanities</span>
-  </a>
-  <div class="flag-r">
-    <p class="tag">Humanities research in and on the vector medium</p>
-    <p class="where">A research lab at the University of Sussex</p>
+<header class="hero">
+  <!-- Background: Kuki Shuzo, Guzensei no mondai, 1948 printing (Iwanami Shoten), image 7: National Diet Library Digital Collections, pid 1037966, public domain. -->
+  <img class="hero-img" src="assets/kuki-1948-introduction.jpg" alt="" width="1400" height="1003">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-top wrap">
+    <a class="logo-box" href="./" aria-label="Vector Humanities, home">
+      <svg class="solid mark" aria-hidden="true"></svg>
+      <span>Vector<br>Humanities</span>
+    </a>
+    <nav class="nav-boxes" aria-label="Main">
+      <div class="box">
+        <a href="#projects">Projects</a>
+        <a href="#methods">Methods</a>
+        <a href="books/">Books</a>
+      </div>
+      <div class="box">
+        <a href="#conventions">Conventions</a>
+        <a href="https://github.com/vector-humanities">GitHub</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark">Dark</button>
+      </div>
+    </nav>
+  </div>
+  <div class="hero-story wrap">
+    <p class="chip">Vector Humanities <span aria-hidden="true">|</span> University of Sussex</p>
+    <h1 class="hero-head" id="lead-head">Archives, sources and research tools now rely on a vector medium</h1>
+    <p class="standfirst">Translations, readings and editions made with the methods of vector theory, from Kuki Shūzō's <i>The Problem of Contingency</i> to the manuscript of <i>Billy Budd</i> and the source code of ELIZA.</p>
+    <a class="cta" href="#projects">See the projects <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </header>
 
-<div class="dateline wrap">
-  <nav aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="#methods">Methods</a>
-    <a href="books/">Books</a>
-    <a href="#conventions">Conventions</a>
-    <a href="https://github.com/vector-humanities">GitHub</a>
-  </nav>
-  <div class="dateline-r">
-    <a class="doi" href="https://doi.org/10.5281/zenodo.23764808">doi:10.5281/zenodo.23764808</a>
-    <button class="theme-toggle" type="button" aria-label="Switch between light and dark">Dark</button>
-  </div>
+<div class="strap wrap">
+  <p class="tag">Humanities research in and on the vector medium</p>
+  <p class="where">A research lab at the University of Sussex&ensp;<a href="https://doi.org/10.5281/zenodo.23764808">doi:10.5281/zenodo.23764808</a></p>
 </div>
 
 <main id="main">
 
-  <section class="front wrap" id="about" aria-labelledby="lead-head">
+  <section class="front wrap" id="about" aria-label="About Vector Humanities">
     <article class="lead">
-      <h1 id="lead-head">Archives, sources and research tools now sit inside a vector medium</h1>
-      <p class="deck">Translations, readings and editions made with the methods of vector theory.</p>
       <div class="columns">
         <p>Large language models and diffusion systems hold text, image and sound as positions in high-dimensional vector spaces, and they generate new material by moving through those spaces. In that geometry difference becomes distance and meaning becomes location, and the geometry shapes what can be represented, retrieved and said. Humanities scholars encounter a new mediation of their archives, their students' writing and their own research tools through the vector medium.</p>
         <p>Vector Humanities documents new vector projects drawing on the <a href="https://vector-lab-tools.github.io">Vector Lab</a> and related tools. Each one has a humanities object at its centre (a book to translate, a corpus to read, an archive to edit) and works on it with methods and theory developed in the wider vector theory programme.</p>
@@ -85,7 +93,7 @@
   <section id="projects" class="wrap" aria-labelledby="projects-head">
     <div class="section-bar"><h2 id="projects-head">Projects</h2><span>Current work</span></div>
 
-    <article class="top-story">
+    <article class="top-story" id="kuki">
       <div class="story-text">
         <p class="label">Vector translation</p>
         <h3><i>The Problem of Contingency</i></h3>
