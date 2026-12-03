@@ -182,7 +182,7 @@ figcaption { font: 13px/1.4 var(--sans); color: var(--grey); margin-top: 6px; }
 .hero-top, .hero-story { position: relative; z-index: 1; }
 .hero-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-top: 26px; }
 .logo-box { display: flex; flex-direction: column; align-items: center; gap: 6px; background: var(--box); color: var(--box-text); text-decoration: none; padding: 12px 14px 10px; border: 1px solid rgba(255, 255, 255, .25); }
-.logo-box .mark { width: 64px; height: 64px; --solid-front: #ffffff; --solid-back: rgba(255, 255, 255, .35); }
+.logo-box .mark { width: 72px; height: 72px; display: block; overflow: visible; }
 .logo-box span { font: 400 17px/1 var(--head); text-align: center; letter-spacing: .01em; }
 .nav-boxes { display: flex; gap: 16px; margin-top: 18px; }
 .nav-boxes .box { display: flex; align-items: center; gap: 4px; background: var(--box); padding: 6px 10px; border-radius: 3px; }
@@ -215,7 +215,7 @@ figcaption { font: 13px/1.4 var(--sans); color: var(--grey); margin-top: 6px; }
 }
 @media (max-width: 720px) {
   .strap::before { left: 16px; right: 16px; }
-  .logo-box .mark { width: 48px; height: 48px; }
+  .logo-box .mark { width: 54px; height: 54px; }
   .logo-box span { font-size: 14px; }
   .nav-boxes .box { padding: 4px 6px; flex-wrap: wrap; justify-content: flex-end; }
   .hero-head { font-size: 36px; }
