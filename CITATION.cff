@@ -22,9 +22,9 @@ url: "https://vector-humanities.github.io/"
 license:
   - CC-BY-4.0
   - GPL-3.0-or-later
-version: "1.0.0"
+version: "1.0.1"
 doi: "10.5281/zenodo.23764808"
-date-released: "2026-10-29"
+date-released: "2026-12-03"
 keywords:
   - vector humanities
   - vector medium
