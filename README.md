@@ -4,7 +4,7 @@
 
 Landing page for [Vector Humanities](https://github.com/vector-humanities), served by GitHub Pages at <https://vector-humanities.github.io>.
 
-Static HTML, CSS and JavaScript with no build step. `index.html` is the page, laid out as a newspaper front page; `assets/style.css` holds the light and dark themes; `assets/solid.js` draws the turning rhombicuboctahedron beside the lead text. `brand/` holds the VH mark (`vh-mark.svg`), favicon, avatar, banner and social card. To preview locally:
+Static HTML, CSS and JavaScript with no build step. `index.html` is the page, laid out as a newspaper front page; `assets/style.css` holds the light and dark themes. `brand/` holds the VH mark (`vh-mark.svg`), favicon, avatar, banner and social card. To preview locally:
 
 ```bash
 python3 -m http.server 8842
@@ -12,7 +12,7 @@ python3 -m http.server 8842
 
 ## Licence
 
-The site's text and images are licensed under [CC BY 4.0](LICENSE), except third-party images, which keep their own licences as recorded in the HTML comment beside each one. The code (`assets/solid.js` and the generators in `brand/src/`) is licensed under the [GNU GPL, version 3 or later](COPYING).
+The site's text and images are licensed under [CC BY 4.0](LICENSE), except third-party images, which keep their own licences as recorded in the HTML comment beside each one. The code (the generators in `brand/src/`) is licensed under the [GNU GPL, version 3 or later](COPYING).
 
 ## Citation
 

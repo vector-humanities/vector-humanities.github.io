@@ -12,8 +12,8 @@ The mark is V and H on the covers of a book, seen from the spine and set in a cu
 
 The favicon (`assets/favicon.svg`) is `vh-mark.svg`.
 
-Colours: ink #121212 on white, with grey #8c8c8c for the vectors and #c2c2c2 for the frame; on dark, #f2f1ec, #8f8f8a and #55554f. Ultramarine #1d2770 for the logo box and the avatar, and #2f3fae for the turning solid on the site; vermilion #e8452a for buttons and the solid's points; maple #e9c891 for the chip. Type: Gloock for the name and headlines, Literata for text, Familjen Grotesk for labels.
+Colours: ink #121212 on white, with grey #8c8c8c for the vectors and #c2c2c2 for the frame; on dark, #f2f1ec, #8f8f8a and #55554f. Ultramarine #1d2770 for the logo box and the avatar; vermilion #e8452a for buttons; maple #e9c891 for the chip. Type: Gloock for the name and headlines, Literata for text, Familjen Grotesk for labels.
 
 `src/mark/` holds the generators for the mark: `make_book.py` draws the cube, the covers and the open book; `make_serif.py` lays Gloock's V and H (outlines in `gloock-vh.json`) onto the faces. `src/cards.py` writes the HTML for the card, the banner and the avatar, which are rendered at their own sizes in headless Chrome.
 
-The earlier mark, the rhombicuboctahedron from Luca Pacioli's *De divina proportione* (1509) after Leonardo's drawing, is kept in `mark-*.svg`, with its generators `src/poly.py`, `src/intarsia.py` and `src/export.py`. It survives on the site as the turning solid beside the lead text.
+The earlier mark, the rhombicuboctahedron from Luca Pacioli's *De divina proportione* (1509) after Leonardo's drawing, is kept in `mark-*.svg`, with its generators `src/poly.py`, `src/intarsia.py` and `src/export.py`.
