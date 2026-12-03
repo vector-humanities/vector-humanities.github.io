@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vector Humanities</title>
   <meta name="description" content="Humanities research in and on the vector medium: projects that apply vector theory, the Vector Lab instruments, critical code studies and vector translation to texts, translations and archives.">
-  <meta name="theme-color" content="#f8f5ee" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b0e15" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <meta property="og:title" content="Vector Humanities">
   <meta property="og:description" content="Humanities research in and on the vector medium.">
@@ -25,414 +25,306 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500&display=swap&text=%E5%81%B6%E7%84%B6%E6%80%A7%E3%81%AE%E5%95%8F%E9%A1%8C">
-  <link rel="preload" as="image" href="assets/floor.jpg">
-  <link rel="stylesheet" href="assets/style.css?v=8">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Familjen+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Vector Humanities home">
-      <svg class="brand-mark" width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><path d="M8.39,66.34 L11.01,37.59" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M30.38,14.96 L58.35,8.00" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M42.01,92.00 L70.82,90.32" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M91.61,66.13 L88.97,37.30" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M70.82,90.32 L91.61,66.13" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M11.01,37.59 L17.19,23.45" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M17.19,23.45 L30.38,14.96" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M26.87,87.65 L42.01,92.00" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M82.18,23.16 L88.97,37.30" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M8.39,66.34 L26.87,87.65" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M58.35,8.00 L82.18,23.16" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M8.39,66.34 L14.56,56.63" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M49.48,15.85 L58.35,8.00" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M59.99,85.29 L70.82,90.32" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M84.78,56.43 L91.61,66.13" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M14.56,56.63 L17.19,23.45" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M26.87,87.65 L14.56,56.63" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M17.19,23.45 L49.48,15.85" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M26.87,87.65 L59.99,85.29" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M49.48,15.85 L82.18,23.16" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M84.78,56.43 L82.18,23.16" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M59.99,85.29 L84.78,56.43" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M14.56,56.63 L49.45,51.31" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M49.45,51.31 L49.48,15.85" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M59.99,85.29 L49.45,51.31" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/><path d="M49.45,51.31 L84.78,56.43" style="stroke:var(--blue)" stroke-width="4.44" stroke-linecap="round"/></svg>
-      <span>Vector Humanities</span>
-    </a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a class="hide-sm" href="#methods">Methods</a>
-      <a class="hide-sm" href="books/">Books</a>
-      <a class="hide-sm" href="#related">Related</a>
-      <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle light and dark theme">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-      </button>
-    </nav>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="masthead wrap">
+  <a class="flag" href="./" aria-label="Vector Humanities, home">
+    <svg class="solid mark" aria-hidden="true"></svg>
+    <span class="name">Vector<br>Humanities</span>
+  </a>
+  <div class="flag-r">
+    <p class="tag">Humanities research in and on the vector medium</p>
+    <p class="where">A research lab at the University of Sussex</p>
   </div>
 </header>
 
-<main id="top">
-
-  <div class="hero">
-    <svg id="scene" aria-hidden="true" preserveAspectRatio="none"></svg>
-    <div class="wrap">
-      <div class="hero-copy">
-      <p class="eyebrow">Research projects · University of Sussex</p>
-      <h1>Vector<br><em>Humanities</em></h1>
-      <p class="lede">Humanities research in and on the vector medium. Translations, readings and editions made with the methods of vector theory.</p>
-      <div class="cta">
-        <a class="btn primary" href="#projects">See the projects</a>
-        <a class="btn" href="https://github.com/vector-humanities">github.com/vector-humanities</a>
-      </div>
-    </div>
-      </div>
+<div class="dateline wrap">
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#methods">Methods</a>
+    <a href="books/">Books</a>
+    <a href="#conventions">Conventions</a>
+    <a href="https://github.com/vector-humanities">GitHub</a>
+  </nav>
+  <div class="dateline-r">
+    <a class="doi" href="https://doi.org/10.5281/zenodo.23764808">doi:10.5281/zenodo.23764808</a>
+    <button class="theme-toggle" type="button" aria-label="Switch between light and dark">Dark</button>
   </div>
+</div>
 
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="num">01 · About</p>
-        <h2>Archives, sources and research tools now sit inside the vector medium.</h2>
-      </div>
-      <div class="prose indent reveal">
+<main id="main">
+
+  <section class="front wrap" id="about" aria-labelledby="lead-head">
+    <article class="lead">
+      <h1 id="lead-head">Archives, sources and research tools now sit inside a vector medium</h1>
+      <p class="deck">Translations, readings and editions made with the methods of vector theory.</p>
+      <div class="columns">
         <p>Large language models and diffusion systems hold text, image and sound as positions in high-dimensional vector spaces, and they generate new material by moving through those spaces. In that geometry difference becomes distance and meaning becomes location, and the geometry shapes what can be represented, retrieved and said. Humanities scholars encounter a new mediation of their archives, their students' writing and their own research tools through the vector medium.</p>
         <p>Vector Humanities documents new vector projects drawing on the <a href="https://vector-lab-tools.github.io">Vector Lab</a> and related tools. Each one has a humanities object at its centre (a book to translate, a corpus to read, an archive to edit) and works on it with methods and theory developed in the wider vector theory programme.</p>
         <p>The vector medium is both the instrument and the object of this work. The tools here are built with large language models, and some, such as vector translation, use them on the material directly; the Vector Lab instruments take those same systems as their object of study. A medium used to study itself would be circular if the evidence came from the models' own reports, so the evidence here comes from outside the model: a surviving paper tape, a manuscript leaf, a page image, or a measurement on a model's outputs that can be repeated on the same model.</p>
-        <p>Vector Humanities also takes a step forward that the vector medium makes possible, here called <b>vector toolmaking</b><sup class="fnref"><a href="#fn-he" id="fnref-he" aria-label="Note 1">1</a></sup>: creating tools, digital or vector-based, that enable humanities scholars to research and work with their materials. The benches, instruments and toolkits under <a href="#methods">Methods and Approaches</a> are its first examples.</p>
-        <aside class="footnotes" aria-label="Notes">
-          <p id="fn-he"><span class="fn-num">1</span> Here I use toolmaking for the practices of theorising, designing, building and deploying tools for the humanities, and I take it to be medium-specific. Digital toolmaking was slow and costly, because the infrastructure the work needed did not yet exist and had to be built alongside it. Vector toolmaking is accelerated by the vector medium, so that tools, infrastructure and research-support architectures can be built at a speed the digital humanities could only aspire to due to the complexity and labour required to make them. The vector space also becomes a source of new forms of encoding, organisation and generation for humanities materials, whether text, audio, image, film or code. <a href="#fnref-he" class="fn-back" aria-label="Back to the text">↩</a></p>
-        </aside>
+        <p>Vector Humanities also takes a step forward that the vector medium makes possible, here called vector toolmaking<sup class="fnref"><a href="#fn-he" id="fnref-he" aria-label="Note on vector toolmaking">1</a></sup>: creating tools, digital or vector-based, that enable humanities scholars to research and work with their materials. The benches, instruments and toolkits under <a href="#methods">Methods and approaches</a> are its first examples.</p>
       </div>
-
-    </div>
+    </article>
+    <aside class="side">
+      <figure>
+        <svg class="solid big" data-animate="true" role="img" aria-label="A wireframe rhombicuboctahedron, turning slowly; drag to spin it"></svg>
+        <figcaption>The rhombicuboctahedron, after Leonardo's drawing for Luca Pacioli, <i>De divina proportione</i> (1509). Drag to turn it.</figcaption>
+      </figure>
+      <div class="note" id="fn-he">
+        <h2><span class="fn-num">1</span> Vector toolmaking</h2>
+        <p>Here I use toolmaking for the practices of theorising, designing, building and deploying tools for the humanities, and I take it to be medium-specific. Digital toolmaking was slow and costly, because the infrastructure the work needed did not yet exist and had to be built alongside it. Vector toolmaking is accelerated by the vector medium, so that tools, infrastructure and research-support architectures can be built at a speed the digital humanities could only aspire to due to the complexity and labour required to make them. The vector space also becomes a source of new forms of encoding, organisation and generation for humanities materials, whether text, audio, image, film or code. <a href="#fnref-he" class="fn-back" aria-label="Back to the text">↩</a></p>
+      </div>
+    </aside>
   </section>
 
-  <section id="projects">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="num">02 · Projects</p>
-        <h2>Current work</h2>
+  <section id="projects" class="wrap" aria-labelledby="projects-head">
+    <div class="section-bar"><h2 id="projects-head">Projects</h2><span>Current work</span></div>
+
+    <article class="top-story">
+      <div class="story-text">
+        <p class="label">Vector translation</p>
+        <h3><i>The Problem of Contingency</i></h3>
+        <p class="hands"><span lang="ja">偶然性の問題</span>. Kuki Shūzō, 1935. Vector translated by David M. Berry</p>
+        <p>A complete English translation of Kuki Shūzō's <i lang="ja-Latn">Gūzensei no mondai</i> (Iwanami Shoten, 1935), his study of contingency in its categorical, hypothetical and disjunctive forms, which has not previously been published in English in full. It is made from the National Diet Library scans of the 1948 printing, which are in the public domain.</p>
+        <p>The translation was drafted by a swarm of AI agents working through the page images under a shared brief that fixed glossary, register and conventions. Each section exists in a literal version and in the translation, each checked against the other and against the images. The terms, corrections and apparatus are the translator's.</p>
+        <p>The <a href="https://vector-humanities.github.io/kuki-bench/">Kuki Research Bench</a>, built on bench-kit, sets each page image of the 1948 printing beside the translation, with the literal version one switch away, a glossary showing where each rendering falls, the change lists, and a search of the library's OCR.</p>
+        <p>One case shows the kind of work the bench supports. Its glossary flagged “ground” as the word for two of Kuki's terms, <span lang="ja">根據</span> and <span lang="ja">理由</span>. This was a problem as it didn't distinguish between his two definitions. They are now better handled by using <span lang="ja">根據</span> as “Ground” and <span lang="ja">理由</span> as “ground”, and Encounter/encounter (<span lang="ja">邂逅</span>/<span lang="ja">遭遇</span>) and Modality/modality (<span lang="ja">樣相性</span>/<span lang="ja">樣相</span>) separated the same way.</p>
+        <p>The book is free to download: Kuki, S. (2026) <i>The Problem of Contingency</i>. Translated by D.M. Berry. Brighton: Vector Humanities Editions. Available at: <a href="https://doi.org/10.5281/zenodo.24631692">https://doi.org/10.5281/zenodo.24631692</a>.</p>
+        <p>Preliminary edition, version 1.1, published November 2026; research bench live. Not yet checked against the <i>Kuki Shūzō zenshū</i> or Omodaka Hisayuki's French translation (1966).</p>
+        <p class="facts">331 pages of the 1948 printing; c. 96,600 words in the translation; 480 translator's notes; 22 figures from the NDL scans.</p>
+        <p class="links"><a href="https://doi.org/10.5281/zenodo.24631692">Download the book</a><a href="https://vector-humanities.github.io/kuki-bench/">Research bench</a><a href="books/">Book series</a></p>
+        <span class="stamp">Published, version 1.1</span>
       </div>
+      <figure class="print tall">
+        <!-- Kuki Shuzo, Guzensei no mondai, 1948 printing (Iwanami Shoten), image 7: National Diet Library Digital Collections, pid 1037966, public domain. https://dl.ndl.go.jp/pid/1037966 (copy from the Kuki Research Bench, img/full/007.webp) -->
+        <a href="https://vector-humanities.github.io/kuki-bench/" aria-label="Open the Kuki Research Bench"><img src="assets/kuki-1948-introduction.jpg" alt="A spread of the 1948 printing of Gūzensei no mondai, vertical Japanese text with a library seal" width="1400" height="1003"></a>
+        <figcaption>A spread from the 1948 printing. National Diet Library Digital Collections, public domain.</figcaption>
+      </figure>
+    </article>
 
-      <article class="project reveal">
-        <div class="cover lab" style="background-image: url('assets/vector-lab-cover.jpg?v=3'); background-position: center top">
-          <!-- cover: composed image for the Vector Lab card, one visual signature per instrument: Manifold Atlas (scatter cloud, cones, concept arrows), LLMbench (logp / t readout in the top-left panel), Vectorography (ghost V letterform). Made by the Vector Lab Website session, rendered 1500x1800 in headless Chrome. -->
-          <a class="cover-link" href="https://vector-lab-tools.github.io" aria-label="Open the Vector Lab site"></a>
-          <div class="cover-text">
-            <span class="tag">Vector theory</span>
-          </div>
-          <div class="cover-text">
-            <h3>Vector Lab</h3>
-            <p class="by">Research instruments for the vector medium</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>Vector Lab takes the vector medium itself as its object: the geometry of embedding spaces, the token probabilities from which language models generate text, and the paths diffusion models take as they generate an image. Its instruments test interpretive claims about these systems against measurements of their outputs that can be repeated on the same model.</p>
-          <p>The instruments are Manifold Atlas, LLMbench, Vectorscope, Manifoldscope, Theoryscope and Diffusion Atlas, with Vectorography, which designs type by moving through a latent space of glyphs. The theory they test is set out in &lsquo;<a href="https://doi.org/10.1007/s13347-026-01162-w">Vector theory: epistemology, political economy, and probabilistic computation</a>&rsquo; (<i>Philosophy &amp; Technology</i>, 2026).</p>
-          <p><b>Status:</b> Manifold Atlas and LLMbench live; the other instruments in alpha.</p>
-          <div class="stats">
-            <div><b>7</b><span>instruments</span></div>
-            <div><b>v1.19.6</b><span>Manifold Atlas</span></div>
-            <div><b>v2.2.30</b><span>LLMbench</span></div>
-            <div><b>GPL-3.0</b><span>licence, all seven</span></div>
-          </div>
-        </div>
-      </article>
+    <article class="top-story flip">
+      <figure class="print">
+        <!-- cover: composed image for the Vector Lab, one visual signature per instrument: Manifold Atlas (scatter cloud, cones, concept arrows), LLMbench (logp / t readout), Vectorography (ghost V letterform). Made by the Vector Lab Website session. -->
+        <a href="https://vector-lab-tools.github.io" aria-label="Open the Vector Lab site"><img src="assets/vector-lab-cover.jpg?v=3" alt="Composite of the Vector Lab instruments: a scatter of embedded concepts, cones and arrows, a probability readout and a ghostly letter V" width="1500" height="1800" style="object-position: 50% 30%"></a>
+      </figure>
+      <div class="story-text">
+        <p class="label">Vector theory</p>
+        <h3>Vector Lab</h3>
+        <p class="hands">Research instruments for the vector medium</p>
+        <p>Vector Lab takes the vector medium itself as its object: the geometry of embedding spaces, the token probabilities from which language models generate text, and the paths diffusion models take as they generate an image. Its instruments test interpretive claims about these systems against measurements of their outputs that can be repeated on the same model.</p>
+        <p>The instruments are Manifold Atlas, LLMbench, Vectorscope, Manifoldscope, Theoryscope and Diffusion Atlas, with Vectorography, which designs type by moving through a latent space of glyphs. The theory they test is set out in &lsquo;<a href="https://doi.org/10.1007/s13347-026-01162-w">Vector theory: epistemology, political economy, and probabilistic computation</a>&rsquo; (<i>Philosophy &amp; Technology</i>, 2026).</p>
+        <p>Manifold Atlas and LLMbench are live; the other instruments are in alpha.</p>
+        <p class="facts">Seven instruments; Manifold Atlas v1.19.6; LLMbench v2.2.30; GPL-3.0, all seven.</p>
+        <p class="links"><a href="https://vector-lab-tools.github.io">vector-lab-tools.github.io</a></p>
+        <span class="stamp">Two live, five in alpha</span>
+      </div>
+    </article>
 
-      <article class="project reveal">
-        <div class="cover">
-          <a class="cover-link" href="https://vector-humanities.github.io/kuki-bench/" aria-label="Open the Kuki Research Bench"></a>
-          <p class="jp" lang="ja">偶然性の問題</p>
-          <div class="cover-text">
-            <span class="tag">Vector translation</span>
-          </div>
-          <div class="cover-text">
-            <h3>The Problem of Contingency</h3>
-            <p class="by">Kuki Shūzō, 1935<br>vector translated by David M. Berry</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>A complete English translation of Kuki Shūzō's <i lang="ja-Latn">Gūzensei no mondai</i> (Iwanami Shoten, 1935), his study of contingency in its categorical, hypothetical and disjunctive forms, which has not previously been published in English in full. It is made from the National Diet Library scans of the 1948 printing, which are in the public domain.</p>
-          <p>The translation was drafted by a swarm of AI agents working through the page images under a shared brief that fixed glossary, register and conventions. Each section exists in a literal version and in the translation, each checked against the other and against the images. The terms, corrections and apparatus are the translator's.</p>
-          <p>The <a href="https://vector-humanities.github.io/kuki-bench/">Kuki Research Bench</a>, built on bench-kit, sets each page image of the 1948 printing beside the translation, with the literal version one switch away, a glossary showing where each rendering falls, the change lists, and a search of the library's OCR.</p>
-          <p>One case shows the kind of work the bench supports. Its glossary flagged “ground” as the word for two of Kuki's terms, <span lang="ja">根據</span> and <span lang="ja">理由</span>. This was a problem as it didn't distinguish between his two definitions. They are now better handled by using <span lang="ja">根據</span> as “Ground” and <span lang="ja">理由</span> as “ground”, and Encounter/encounter (<span lang="ja">邂逅</span>/<span lang="ja">遭遇</span>) and Modality/modality (<span lang="ja">樣相性</span>/<span lang="ja">樣相</span>) separated the same way.</p>
-          <p>The book is free to download: Kuki, S. (2026) <i>The Problem of Contingency</i>. Translated by D.M. Berry. Brighton: Vector Humanities Editions. Available at: <a href="https://doi.org/10.5281/zenodo.24631692">https://doi.org/10.5281/zenodo.24631692</a>.</p>
-          <p><b>Status:</b> preliminary edition, version 1.1, published November 2026; research bench live. Not yet checked against the <i>Kuki Shūzō zenshū</i> or Omodaka Hisayuki's French translation (1966).</p>
-          <div class="stats">
-            <div><b>331</b><span>pages of the 1948 printing</span></div>
-            <div><b>c. 96,600</b><span>words, translation</span></div>
-            <div><b>480</b><span>translator's notes</span></div>
-            <div><b>22</b><span>figures from the NDL scans</span></div>
-          </div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="cover photo paper" style="background-image: url('assets/books-covers.jpg'); background-position: 50% 50%">
+    <div class="stories">
+      <article class="story">
+        <figure class="print">
           <!-- Covers in proof: Kuki Shuzo, The Problem of Contingency; Florens Christian Rang, Historical Psychology of Carnival. From books/assets. -->
-          <a class="cover-link" href="books/" aria-label="Open Vector Humanities Editions and Contingencies"></a>
-          <div class="cover-text">
-            <span class="tag">Book series</span>
-          </div>
-          <div class="cover-text">
-            <h3>Vector Humanities Editions &amp; Contingencies</h3>
-            <p class="by">Two open series of books</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>Vector Humanities Editions publishes translations made by the vector translation method; Contingencies publishes new commissioned work. Every book is open access under CC BY 4.0 and is published with its workings: decisions log, build report, and the records of corrections between text and typesetting.</p>
-          <p>Published: Kuki Shūzō, <a href="https://doi.org/10.5281/zenodo.24631692"><i>The Problem of Contingency</i></a> (preliminary edition, 2026). In preparation: Florens Christian Rang, <i>Historical Psychology of Carnival</i>.</p>
-          <p><b>Status:</b> <a href="books/">series page</a> live; first book published November 2026.</p>
-          <div class="stats">
-            <div><b>2</b><span>series</span></div>
-            <div><b>1</b><span>book published</span></div>
-            <div><b>1</b><span>book in preparation</span></div>
-            <div><b>CC BY</b><span>4.0 licence</span></div>
-          </div>
-        </div>
+          <a href="books/" aria-label="Open Vector Humanities Editions and Contingencies"><img src="assets/books-covers.jpg" alt="Two book covers: The Problem of Contingency and Historical Psychology of Carnival" loading="lazy"></a>
+        </figure>
+        <p class="label">Book series</p>
+        <h3>Vector Humanities Editions &amp; Contingencies</h3>
+        <p class="hands">Two open series of books</p>
+        <p>Vector Humanities Editions publishes translations made by the vector translation method; Contingencies publishes new commissioned work. Every book is open access under CC BY 4.0 and is published with its workings: decisions log, build report, and the records of corrections between text and typesetting.</p>
+        <p>Published: Kuki Shūzō, <a href="https://doi.org/10.5281/zenodo.24631692"><i>The Problem of Contingency</i></a> (preliminary edition, 2026). In preparation: Florens Christian Rang, <i>Historical Psychology of Carnival</i>.</p>
+        <p class="links"><a href="books/">Series page</a></p>
+        <span class="stamp">First book published</span>
       </article>
 
-      <article class="project reveal">
-        <div class="cover photo paper" style="background-image: url('assets/billy-budd-leaf.jpg')">
+      <article class="story">
+        <figure class="print">
           <!-- Opening leaf of the story, Billy Budd manuscript. MS Am 188 (363), Houghton Library, Harvard University. Public domain.
                https://commons.wikimedia.org/wiki/File:Houghton_MS_Am_188_(363)_-_Billy_Budd_manuscript_1.jpg -->
-          <a class="cover-link" href="https://vector-humanities.github.io/melville/" aria-label="Open the Melville Research Bench" title="MS Am 188 (363), Houghton Library, Harvard University"></a>
-          <div class="cover-text">
-            <span class="tag">Research bench</span>
-          </div>
-          <div class="cover-text">
-            <h3>Melville Research Bench</h3>
-            <p class="by"><i>Billy Budd</i> and the short tales<br>Michael Jonik and David M. Berry</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>A bench for reading, annotating and comparing Herman Melville's <i>Billy Budd</i> and his short tales in their versions: the manuscript's states of revision, the editions made from it, and the magazine and book texts of the tales. A joint project of Michael Jonik and David M. Berry (University of Sussex).</p>
-          <p><i>Billy Budd</i> is read from the Melville Electronic Library's TEI, loaded from MEL's own repository at a fixed commit, not copied. The bench is built on bench-kit, the modules shared by the critical code studies benches.</p>
-          <p><b>Status:</b> Alpha</p>
-          <div class="stats">
-            <div><b>4</b><span>versions of <i>Billy Budd</i></span></div>
-            <div><b>449</b><span>manuscript leaves</span></div>
-            <div><b>3,799</b><span>deletions encoded</span></div>
-            <div><b>3,509</b><span>additions encoded</span></div>
-          </div>
-        </div>
+          <a href="https://vector-humanities.github.io/melville/" aria-label="Open the Melville Research Bench"><img src="assets/billy-budd-leaf.jpg" alt="The opening leaf of the Billy Budd manuscript in Melville's hand" loading="lazy"></a>
+        </figure>
+        <p class="label">Research bench</p>
+        <h3>Melville Research Bench</h3>
+        <p class="hands"><i>Billy Budd</i> and the short tales. Michael Jonik and David M. Berry</p>
+        <p>A bench for reading, annotating and comparing Herman Melville's <i>Billy Budd</i> and his short tales in their versions: the manuscript's states of revision, the editions made from it, and the magazine and book texts of the tales. A joint project of Michael Jonik and David M. Berry (University of Sussex).</p>
+        <p><i>Billy Budd</i> is read from the Melville Electronic Library's TEI, loaded from MEL's own repository at a fixed commit, not copied. The bench is built on bench-kit, the modules shared by the critical code studies benches.</p>
+        <p class="facts">Four versions of <i>Billy Budd</i>; 449 manuscript leaves; 3,799 deletions and 3,509 additions encoded.</p>
+        <p class="links"><a href="https://vector-humanities.github.io/melville/">Open the bench</a></p>
+        <span class="stamp">Alpha</span>
       </article>
 
-      <article class="project reveal">
-        <div class="cover photo dense" style="background-image: url('assets/eliza-cover.jpg'); background-position: left top">
+      <article class="story">
+        <figure class="print">
           <!-- Screenshot of the ELIZA Research Bench (findingeliza.org/research/), Read view of ELIZA 1965b, lines 253-304.
                The 1965 MAD-SLIP source is from Joseph Weizenbaum's papers at MIT (MIT Distinctive Collections), released CC0;
                the bench interface is the project's own (critical-code-studies/ELIZA, bench-kit). -->
-          <a class="cover-link" href="https://findingeliza.org/research/" aria-label="Open the ELIZA Research Bench"></a>
-          <div class="cover-text">
-            <span class="tag">Critical code studies</span>
-          </div>
-          <div class="cover-text">
-            <h3>ELIZA (1964–68)</h3>
-            <p class="by">A critical code studies reading<br>David M. Berry, Sarah Ciston, Anthony C. Hay, Mark C. Marino, Peter Millican, Arthur I. Schwarz, Jeff Shrager and Peggy Weil</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>After <i>Inventing ELIZA</i> (MIT Press, 2026), the project turns from the book to the archive. It reads ELIZA as a family of texts: the 1965 MAD-SLIP source and its SLIP library, the DOCTOR scripts and their 1965 tapes, the conversations that survive, and the ports that followed, from Cosell's Lisp to BASIC and C.</p>
-          <p>The instruments are <a href="https://findingeliza.org">findingeliza.org</a>; the ELIZA Research Bench, which collates the versions line by line and by routine and carries shared annotation; a public Implementations archive of 138 reimplementations, with their descent and features; and a paratext archive of documents about the program, held privately for the team.</p>
-          <p><i>Inventing ELIZA</i> predates the bench, which was created for the work that followed the book's publication. The bench formalises many of the practices the team developed by hand, to make it easier to annotate, collect materials and undertake comparative close readings of source code.</p>
-          <p><b>Status:</b> site and research bench live; Implementations archive public; paratext archive in use by the team.</p>
-          <div class="stats">
-            <div><b>1964–68</b><span>MIT CTSS, from HELP to the last scripts</span></div>
-            <div><b>21</b><span>versions, scripts and outputs on the bench</span></div>
-            <div><b>138</b><span>implementations catalogued</span></div>
-            <div><b>414</b><span>paratext items</span></div>
-          </div>
-        </div>
+          <a href="https://findingeliza.org/research/" aria-label="Open the ELIZA Research Bench"><img src="assets/eliza-cover.jpg" alt="The ELIZA Research Bench showing the 1965 MAD-SLIP source" loading="lazy" style="object-position: 0 0"></a>
+        </figure>
+        <p class="label">Critical code studies</p>
+        <h3>ELIZA, 1964–68</h3>
+        <p class="hands">David M. Berry, Sarah Ciston, Anthony C. Hay, Mark C. Marino, Peter Millican, Arthur I. Schwarz, Jeff Shrager and Peggy Weil</p>
+        <p>After <i>Inventing ELIZA</i> (MIT Press, 2026), the project turns from the book to the archive. It reads ELIZA as a family of texts: the 1965 MAD-SLIP source and its SLIP library, the DOCTOR scripts and their 1965 tapes, the conversations that survive, and the ports that followed, from Cosell's Lisp to BASIC and C.</p>
+        <p>The instruments are <a href="https://findingeliza.org">findingeliza.org</a>; the ELIZA Research Bench, which collates the versions line by line and by routine and carries shared annotation; a public Implementations archive of 138 reimplementations, with their descent and features; and a paratext archive of documents about the program, held privately for the team.</p>
+        <p><i>Inventing ELIZA</i> predates the bench, which was created for the work that followed the book's publication. The bench formalises many of the practices the team developed by hand, to make it easier to annotate, collect materials and undertake comparative close readings of source code.</p>
+        <p class="facts">MIT CTSS, 1964–68, from HELP to the last scripts; 21 versions, scripts and outputs on the bench; 138 implementations catalogued; 414 paratext items.</p>
+        <p class="links"><a href="https://findingeliza.org/research/">Research bench</a><a href="https://findingeliza.org">findingeliza.org</a></p>
+        <span class="stamp">Site and bench live</span>
       </article>
 
-      <article class="project reveal">
-        <div class="cover photo" style="background-image: url('assets/spacewar-type30.jpg')">
+      <article class="story">
+        <figure class="print">
           <!-- Photo: Joi Ito, CC BY 2.0. Spacewar! running on the Computer History Museum's PDP-1.
                https://commons.wikimedia.org/wiki/File:Spacewar!-PDP-1-20070512.jpg  https://creativecommons.org/licenses/by/2.0/ -->
-          <a class="cover-link" href="https://spacewar1962.github.io/spacewar/" aria-label="Open the Spacewar! project site" title="Photo: Joi Ito, CC BY 2.0"></a>
-          <div class="cover-text">
-            <span class="tag">Critical code studies</span>
-          </div>
-          <div class="cover-text">
-            <h3>Spacewar! (1962)</h3>
-            <p class="by">A critical code studies reading<br>David M. Berry and Mark C. Marino, with Anthony Hay, Sarah Ciston, Art Schwarz, Claire Carroll and Norbert Landsteiner</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>A critical code studies reading of <i>Spacewar!</i>, the space-combat game written for the DEC PDP-1 at MIT in 1961–62. The original Macro assembly source is read as a cultural text, and a runnable PDP-1 emulator lets the reading move between the listing and the running program.</p>
-          <p>The Research Bench assembles, runs, compares and annotates the surviving versions; there is no single canonical <i>Spacewar!</i>. The principal output is a monograph, a companion to <i>Inventing ELIZA</i> (MIT Press, 2026).</p>
-          <p><b>Status:</b> project site and Research Bench live; monograph in progress.</p>
-          <div class="stats">
-            <div><b>1962</b><span>MIT, PDP-1</span></div>
-            <div><b>4</b><span>PDP-1 version lines</span></div>
-            <div><b>5</b><span>ports with their own pages</span></div>
-            <div><b>2028</b><span>monograph expected</span></div>
-          </div>
-        </div>
+          <a href="https://spacewar1962.github.io/spacewar/" aria-label="Open the Spacewar! project site" title="Photo: Joi Ito, CC BY 2.0"><img src="assets/spacewar-type30.jpg" alt="Spacewar! on the round screen of a PDP-1 Type 30 display" loading="lazy"></a>
+        </figure>
+        <p class="label">Critical code studies</p>
+        <h3><i>Spacewar!</i>, 1962</h3>
+        <p class="hands">David M. Berry and Mark C. Marino, with Anthony Hay, Sarah Ciston, Art Schwarz, Claire Carroll and Norbert Landsteiner</p>
+        <p>A critical code studies reading of <i>Spacewar!</i>, the space-combat game written for the DEC PDP-1 at MIT in 1961–62. The original Macro assembly source is read as a cultural text, and a runnable PDP-1 emulator lets the reading move between the listing and the running program.</p>
+        <p>The Research Bench assembles, runs, compares and annotates the surviving versions; there is no single canonical <i>Spacewar!</i>. The principal output is a monograph, a companion to <i>Inventing ELIZA</i> (MIT Press, 2026).</p>
+        <p class="facts">MIT, PDP-1, 1962; four PDP-1 version lines; five ports with their own pages; monograph expected 2028.</p>
+        <p class="links"><a href="https://spacewar1962.github.io/spacewar/">Project site</a></p>
+        <span class="stamp">Monograph in progress</span>
       </article>
 
-      <article class="project reveal">
-        <div class="cover photo" style="background-image: url('assets/shrdlu-blocks.svg?v=2')">
+      <article class="story">
+        <figure class="print">
           <!-- SHRDLU's blocks world, redrawn for this site as a phosphor wireframe after the Type 340 display. -->
-          <a class="cover-link" href="https://critical-code-studies.github.io/SHRDLU/" aria-label="Open the SHRDLU project site"></a>
-          <div class="cover-text">
-            <span class="tag">Critical code studies</span>
-          </div>
-          <div class="cover-text">
-            <h3>SHRDLU (1968–70)</h3>
-            <p class="by">A critical code studies reading<br>David M. Berry and Mark C. Marino</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>A critical code studies reading of <i>SHRDLU</i>, Terry Winograd's natural-language-understanding program, written in MacLisp and Micro-Planner at the MIT AI Lab in 1968–70. Its blocks-world dialogue became symbolic AI's most celebrated demonstration.</p>
-          <p>The SHRDLU Research Bench, built on bench-kit, reads the source across its surviving implementations, with the program's paratexts catalogued alongside. A companion to the team's readings of <i>ELIZA</i> and <i>Spacewar!</i>.</p>
-          <p><b>Status:</b> project site and Research Bench live.</p>
-          <div class="stats">
-            <div><b>1968–70</b><span>MIT AI Lab</span></div>
-            <div><b>2</b><span>languages, MacLisp and Micro-Planner</span></div>
-            <div><b>11</b><span>implementation files published</span></div>
-            <div><b>363</b><span>paratext items catalogued</span></div>
-          </div>
-        </div>
+          <a href="https://critical-code-studies.github.io/SHRDLU/" aria-label="Open the SHRDLU project site"><img src="assets/shrdlu-blocks.svg?v=2" alt="SHRDLU's blocks world drawn as a green wireframe" loading="lazy"></a>
+        </figure>
+        <p class="label">Critical code studies</p>
+        <h3>SHRDLU, 1968–70</h3>
+        <p class="hands">David M. Berry and Mark C. Marino</p>
+        <p>A critical code studies reading of <i>SHRDLU</i>, Terry Winograd's natural-language-understanding program, written in MacLisp and Micro-Planner at the MIT AI Lab in 1968–70. Its blocks-world dialogue became symbolic AI's most celebrated demonstration.</p>
+        <p>The SHRDLU Research Bench, built on bench-kit, reads the source across its surviving implementations, with the program's paratexts catalogued alongside. A companion to the team's readings of <i>ELIZA</i> and <i>Spacewar!</i>.</p>
+        <p class="facts">MIT AI Lab, 1968–70; MacLisp and Micro-Planner; 11 implementation files published; 363 paratext items catalogued.</p>
+        <p class="links"><a href="https://critical-code-studies.github.io/SHRDLU/">Project site</a></p>
+        <span class="stamp">Site and bench live</span>
       </article>
 
-      <article class="project reveal">
-        <div class="cover photo" style="background-image: url('assets/nostos-cover.jpg'); background-position: center">
+      <article class="story">
+        <figure class="print">
           <!-- Source: in-game screenshot, NostOS (nostos-ai.vercel.app), the island of Ogygia with the stone circle and the terraced hill, cropped portrait, HUD removed, captured by D. Berry 2026 -->
-          <a class="cover-link" href="https://nostos-ai.vercel.app" aria-label="Play Nostos"></a>
-          <div class="cover-text">
-            <span class="tag">Vector literature</span>
-          </div>
-          <div class="cover-text">
-            <h3>Nostos</h3>
-            <p class="by">A game and web-world in the vector medium<br>David M. Berry, 2026</p>
-          </div>
-        </div>
-        <div class="body">
-          <p>Nostos is a vibe-coded isometric game and web-world, built as one long project to test what the vector medium can carry at scale. It wraps a 1990s surface, GeoCities pages, a Netscape browser and a Unix laptop, around a backend generated by large language models, so the content of the new medium is the old one.</p>
-          <p>It casts the player as a close reader of code, rewarded for going into the source, the archives and the documents rather than taking the surface at face value. A working Standard ML interpreter, checked against a formal definition, runs inside the world, and editing a machine's code is a way to play.</p>
-          <p><b>Status:</b> playable beta, in development; subject of the Stunlaw essay <a href="https://stunlaw.blogspot.com/2026/08/notes-of-nostos-experimental-literary.html"><i>Notes on Nostos</i></a> (2026).</p>
-          <div class="stats">
-            <div><b>17.7bn</b><span>tokens to build</span></div>
-            <div><b>211,576</b><span>lines of source</span></div>
-            <div><b>48</b><span>days of development</span></div>
-            <div><b>1m+</b><span>words of in-world web</span></div>
-          </div>
-        </div>
+          <a href="https://nostos-ai.vercel.app" aria-label="Play Nostos"><img src="assets/nostos-cover.jpg" alt="An isometric island with a stone circle and a terraced hill, from Nostos" loading="lazy"></a>
+        </figure>
+        <p class="label">Vector literature</p>
+        <h3>Nostos</h3>
+        <p class="hands">A game and web-world in the vector medium. David M. Berry, 2026</p>
+        <p>Nostos is a vibe-coded isometric game and web-world, built as one long project to test what the vector medium can carry at scale. It wraps a 1990s surface, GeoCities pages, a Netscape browser and a Unix laptop, around a backend generated by large language models, so the content of the new medium is the old one.</p>
+        <p>It casts the player as a close reader of code, rewarded for going into the source, the archives and the documents rather than taking the surface at face value. A working Standard ML interpreter, checked against a formal definition, runs inside the world, and editing a machine's code is a way to play.</p>
+        <p>In development; subject of the Stunlaw essay <a href="https://stunlaw.blogspot.com/2026/08/notes-of-nostos-experimental-literary.html"><i>Notes on Nostos</i></a> (2026).</p>
+        <p class="facts">17.7bn tokens to build; 211,576 lines of source; 48 days of development; more than a million words of in-world web.</p>
+        <p class="links"><a href="https://nostos-ai.vercel.app">Play Nostos</a></p>
+        <span class="stamp">Playable beta</span>
       </article>
+    </div>
 
-      <p class="more reveal">Further projects will be listed here as they begin. Projects led elsewhere that follow the conventions below are welcome; to propose one, open an issue on the <a href="https://github.com/vector-humanities/vector-humanities.github.io/issues">site's GitHub repository</a>.</p>
+    <p class="more">Further projects will be listed here as they begin. Projects led elsewhere that follow the conventions below are welcome; to propose one, open an issue on the <a href="https://github.com/vector-humanities/vector-humanities.github.io/issues">site's GitHub repository</a>.</p>
+  </section>
+
+  <section id="methods" class="wrap" aria-labelledby="methods-head">
+    <div class="section-bar"><h2 id="methods-head">Methods and approaches</h2><span>Built for the projects above</span></div>
+    <div class="methods">
+      <article class="method">
+        <!-- Manifold Atlas, neighbourhood map: concepts around "democracy" across sub-manifolds. Screenshot from the tool's docs. -->
+        <figure class="print"><a href="https://manifold-atlas.vercel.app" aria-label="Open Manifold Atlas"><img src="assets/manifold-atlas.jpg" alt="Manifold Atlas neighbourhood map of concepts around democracy" loading="lazy"></a></figure>
+        <h3>Manifold Atlas</h3>
+        <p>Compares how embedding models place the same concepts: concept distance, the negation gauge, the hegemony compass, neighbourhood maps, persistent homology. It tests interpretive claims about a model's geometry against measurements of that geometry.</p>
+        <p class="links"><span>v1.19.6</span><a href="https://vector-lab-tools.github.io">Vector Lab</a><a href="https://manifold-atlas.vercel.app">Site</a><a href="https://github.com/vector-lab-tools/manifold-atlas">GitHub</a></p>
+      </article>
+      <article class="method">
+        <!-- LLMbench, probability heatmap: tokens shaded by their probability, with the distribution at a divergence point. Screenshot from the tool's docs. -->
+        <figure class="print"><a href="https://vector-lab-tools.github.io/LLMbench/" aria-label="Open the LLMbench site"><img src="assets/llmbench.jpg" alt="LLMbench probability heatmap with a token's probability distribution" loading="lazy"></a></figure>
+        <h3>LLMbench</h3>
+        <p>Close reading of generated prose: two models answer the same prompt side by side, with annotation, token probabilities, divergence points and analyses of temperature and sampling.</p>
+        <p class="links"><span>v2.2.30</span><a href="https://vector-lab-tools.github.io">Vector Lab</a><a href="https://vector-lab-tools.github.io/LLMbench/">Site</a><a href="https://llm-bench-mu.vercel.app">App</a><a href="https://github.com/vector-lab-tools/LLMbench">GitHub</a></p>
+      </article>
+      <article class="method">
+        <!-- Critical code studies: the CCS Workbench, ELIZA (1966) MAD source with the group's annotations. Screenshot from the CCS-WB docs. -->
+        <figure class="print"><a href="https://github.com/critical-code-studies" aria-label="Open the Critical Code Studies organisation"><img src="assets/ccs-workbench.jpg" alt="The CCS Workbench showing annotated ELIZA source code" loading="lazy"></a></figure>
+        <h3>Critical code studies</h3>
+        <p>Close reading of code as cultural text, applied to the code, prompts and agent briefs that do the work in each project.</p>
+        <p class="links"><a href="https://github.com/critical-code-studies">github.com/critical-code-studies</a></p>
+      </article>
+      <article class="method">
+        <!-- Computational Hermeneutics: the family og-card from the hub, computational-hermeneutics-hub/assets/images/og-card.png, converted to JPG. -->
+        <figure class="print"><a href="https://computational-hermeneutics.github.io/" aria-label="Open the Computational Hermeneutics site"><img src="assets/computational-hermeneutics.jpg" alt="Computational Hermeneutics title card: the family name in serif type beside a braid of parallel bars joined by curved ribbons" loading="lazy"></a></figure>
+        <h3>Computational Hermeneutics</h3>
+        <p>Research instruments that bring the apparatus of textual criticism, the witness, the siglum, the collation, to code, corpora and machine-generated text. It currently includes CCSbench, based on CCS-WB classic, for close reading of code, Source Variorum for comparing witnesses, and Glas Bench for two-column reading after Derrida. A shared kit, hermes-kit, is in preparation.</p>
+        <p class="links"><span>Active</span><a href="https://computational-hermeneutics.github.io/">Site</a><a href="https://github.com/Computational-Hermeneutics">GitHub</a></p>
+      </article>
+      <article class="method">
+        <!-- Bench Kit: the Melville Research Bench Compare view, manuscript against the MEL reading text. Screenshot from the bench-kit docs. -->
+        <figure class="print"><a href="https://critical-code-studies.github.io/bench-kit/" aria-label="Open the Bench Kit site"><img src="assets/bench-kit.jpg" alt="The Melville bench comparing Billy Budd manuscript and reading text with leaf images" loading="lazy" style="object-position: 20% 62%"></a></figure>
+        <h3>Bench Kit</h3>
+        <p>Shared modules for research benches: versions and their genealogy, comparison, annotation shared through Hypothesis, paratexts, findings and export. The SHRDLU, Spacewar!, ELIZA, Melville and Kuki benches are built on it.</p>
+        <p class="links"><a href="https://critical-code-studies.github.io/bench-kit/">critical-code-studies.github.io/bench-kit</a></p>
+      </article>
+      <article class="method">
+        <!-- Vector translation site hero, the mark: two wireframe octahedra joined by a vector. From https://vector-humanities.github.io/vector-translation/ -->
+        <figure class="print"><a href="https://vector-humanities.github.io/vector-translation/" aria-label="Open the Vector translation site"><img src="assets/vector-translation.jpg" alt="" loading="lazy"></a></figure>
+        <h3>Vector translation</h3>
+        <p>A method and toolkit for translating books from page images with AI agents under a translator's direction: the procedure stage by stage, rules learned on the Kuki translation, Claude Code skills for each stage, brief templates, and scripts that check the text and apply corrections. For translators and scholars running a translation of their own.</p>
+        <p class="links"><span>v0.1.1</span><a href="https://vector-humanities.github.io/vector-translation/">Site</a><a href="https://github.com/vector-humanities/vector-translation">GitHub</a></p>
+      </article>
+      <article class="method">
+        <!-- Image: Vector Book share card (vector-book brand/src/card.py) -->
+        <figure class="print"><a href="https://vector-humanities.github.io/vector-book/" aria-label="Open the Vector Book site"><img src="assets/vector-book.jpg?v=5" alt="Vector Book share card: the title in large type over generated streamlines and a warped grid" loading="lazy" style="object-position: 0% 50%"></a></figure>
+        <h3>Vector Book</h3>
+        <p>Book design and typesetting for vector humanities translations and editions. Markdown section files become print-ready books through Pandoc and Typst, in five designs, from a classic scholarly octavo to books with generated fields and vector imagery. Source page numbers sit in the margin, figures carry English glosses, and every build checks for lost notes.</p>
+        <p class="links"><span>Alpha</span><a href="https://vector-humanities.github.io/vector-book/">Site</a><a href="https://github.com/vector-humanities/vector-book">GitHub</a></p>
+      </article>
     </div>
   </section>
 
-  <section id="methods">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="num">03 · Methods</p>
-        <h2>Methods and Approaches</h2>
-      </div>
-      <div class="methods">
-        <div class="method shot reveal">
-          <!-- Manifold Atlas, neighbourhood map: concepts around "democracy" across sub-manifolds. Screenshot from the tool's docs. -->
-          <a class="shot-img" href="https://manifold-atlas.vercel.app" aria-label="Open Manifold Atlas"><img src="assets/manifold-atlas.jpg" alt="Manifold Atlas neighbourhood map of concepts around democracy" width="900" height="743" loading="lazy"></a>
-          <h3>Manifold Atlas</h3>
-          <p>Compares how embedding models place the same concepts: concept distance, the negation gauge, the hegemony compass, neighbourhood maps, persistent homology. It tests interpretive claims about a model's geometry against measurements of that geometry.</p>
-          <p class="src">v1.19.6 · <a href="https://vector-lab-tools.github.io">Vector Lab</a> · <a href="https://manifold-atlas.vercel.app">Site</a> · <a href="https://github.com/vector-lab-tools/manifold-atlas">GitHub</a></p>
-        </div>
-        <div class="method shot reveal">
-          <!-- LLMbench, probability heatmap: tokens shaded by their probability, with the distribution at a divergence point. Screenshot from the tool's docs. -->
-          <a class="shot-img" href="https://vector-lab-tools.github.io/LLMbench/" aria-label="Open the LLMbench site"><img src="assets/llmbench.jpg" alt="LLMbench probability heatmap with a token's probability distribution" width="900" height="610" loading="lazy"></a>
-          <h3>LLMbench</h3>
-          <p>Close reading of generated prose: two models answer the same prompt side by side, with annotation, token probabilities, divergence points and analyses of temperature and sampling.</p>
-          <p class="src">v2.2.30 · <a href="https://vector-lab-tools.github.io">Vector Lab</a> · <a href="https://vector-lab-tools.github.io/LLMbench/">Site</a> · <a href="https://llm-bench-mu.vercel.app">App</a> · <a href="https://github.com/vector-lab-tools/LLMbench">GitHub</a></p>
-        </div>
-        <div class="method shot reveal">
-          <!-- Critical code studies: the CCS Workbench, ELIZA (1966) MAD source with the group's annotations. Screenshot from the CCS-WB docs. -->
-          <a class="shot-img" href="https://github.com/critical-code-studies" aria-label="Open the Critical Code Studies organisation"><img src="assets/ccs-workbench.jpg" alt="The CCS Workbench showing annotated ELIZA source code" width="900" height="525" loading="lazy"></a>
-          <h3>Critical code studies</h3>
-          <p>Close reading of code as cultural text, applied to the code, prompts and agent briefs that do the work in each project.</p>
-          <p class="src"><a href="https://github.com/critical-code-studies">github.com/critical-code-studies</a></p>
-        </div>
-        <div class="method shot reveal">
-          <!-- Computational Hermeneutics: the family og-card from the hub, computational-hermeneutics-hub/assets/images/og-card.png, converted to JPG. -->
-          <a class="shot-img" href="https://computational-hermeneutics.github.io/" aria-label="Open the Computational Hermeneutics site"><img src="assets/computational-hermeneutics.jpg" alt="Computational Hermeneutics title card: the family name in serif type beside a braid of parallel bars joined by curved ribbons, one pair crossing to mark a transposition" width="1200" height="630" loading="lazy"></a>
-          <h3>Computational Hermeneutics</h3>
-          <p>Research instruments that bring the apparatus of textual criticism, the witness, the siglum, the collation, to code, corpora and machine-generated text. It currently includes CCSbench, based on CCS-WB classic, for close reading of code, Source Variorum for comparing witnesses, and Glas Bench for two-column reading after Derrida. A shared kit, hermes-kit, is in preparation.</p>
-          <p class="src">Active · <a href="https://computational-hermeneutics.github.io/">Site</a> · <a href="https://github.com/Computational-Hermeneutics">GitHub</a></p>
-        </div>
-        <div class="method shot reveal">
-          <!-- Bench Kit: the Melville Research Bench Compare view, manuscript against the MEL reading text. Screenshot from the bench-kit docs. -->
-          <a class="shot-img" href="https://critical-code-studies.github.io/bench-kit/" aria-label="Open the Bench Kit site"><img style="object-position: 20% 62%" src="assets/bench-kit.jpg" alt="The Melville bench comparing Billy Budd manuscript and reading text with leaf images" width="960" height="560" loading="lazy"></a>
-          <h3>Bench Kit</h3>
-          <p>Shared modules for research benches: versions and their genealogy, comparison, annotation shared through Hypothesis, paratexts, findings and export. The SHRDLU, Spacewar!, ELIZA, Melville and Kuki benches are built on it.</p>
-          <p class="src"><a href="https://critical-code-studies.github.io/bench-kit/">critical-code-studies.github.io/bench-kit</a></p>
-        </div>
-        <div class="method shot reveal">
-          <!-- Vector translation site hero, the mark: two wireframe octahedra joined by a vector. From https://vector-humanities.github.io/vector-translation/ -->
-          <a class="shot-img" href="https://vector-humanities.github.io/vector-translation/" aria-label="Open the Vector translation site"><img style="object-position: 50% 50%" src="assets/vector-translation.jpg" alt="" width="620" height="380" loading="lazy"></a>
-          <h3>Vector translation</h3>
-          <p>A method and toolkit for translating books from page images with AI agents under a translator's direction: the procedure stage by stage, rules learned on the Kuki translation, Claude Code skills for each stage, brief templates, and scripts that check the text and apply corrections. For translators and scholars running a translation of their own.</p>
-          <p class="src">v0.1.1 · <a href="https://vector-humanities.github.io/vector-translation/">Site</a> · <a href="https://github.com/vector-humanities/vector-translation">GitHub</a></p>
-        </div>
-        <div class="method shot reveal">
-          <!-- Vector Book covers: the wildcard specimen, the classic Kuki frame cover and the wildcard Kuki field cover. From vector-humanities/vector-book, docs/img/covers.png. -->
-          <a class="shot-img" href="https://vector-humanities.github.io/vector-book/" aria-label="Open the Vector Book site"><!-- Image: Vector Book share card (vector-book brand/src/card.py) --><img style="object-position: 0% 50%" src="assets/vector-book.jpg?v=5" alt="Vector Book share card: the title in large type over generated streamlines and a warped grid" width="1200" height="630" loading="lazy"></a>
-          <h3>Vector Book</h3>
-          <p>Book design and typesetting for vector humanities translations and editions. Markdown section files become print-ready books through Pandoc and Typst, in five designs, from a classic scholarly octavo to books with generated fields and vector imagery. Source page numbers sit in the margin, figures carry English glosses, and every build checks for lost notes.</p>
-          <p class="src">Alpha · <a href="https://vector-humanities.github.io/vector-book/">Site</a> · <a href="https://github.com/vector-humanities/vector-book">GitHub</a></p>
-        </div>
-      </div>
+  <section id="conventions" class="wrap" aria-labelledby="conventions-head">
+    <div class="section-bar"><h2 id="conventions-head">How projects are kept</h2><span>Conventions</span></div>
+    <div class="briefs">
+      <div><h3>Provenance</h3><p>Each project records its source edition, the scans it works from, and their rights status.</p></div>
+      <div><h3>AI disclosure</h3><p>Machine drafting is identified as such. Decisions on terms, readings and corrections are logged with their dates.</p></div>
+      <div><h3>Instrument and material</h3><p>Where a model is used to read or measure, the project tries to separate what belongs to the instrument from what belongs to the material.</p></div>
+      <div><h3>Open Access</h3><p>Public-domain sources and project outputs can be published through this work. Open access publications are a key output of this project wherever possible. This project is committed to open science practices.</p></div>
     </div>
   </section>
 
-  <section id="conventions">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="num">04 · Conventions</p>
-        <h2>How projects are kept</h2>
-      </div>
-      <ul class="conventions reveal">
-        <li><b>Provenance</b><span>Each project records its source edition, the scans it works from, and their rights status.</span></li>
-        <li><b>AI disclosure</b><span>Machine drafting is identified as such. Decisions on terms, readings and corrections are logged with their dates.</span></li>
-        <li><b>Instrument and material</b><span>Where a model is used to read or measure, the project tries to separate what belongs to the instrument from what belongs to the material.</span></li>
-        <li><b>Open Access</b><span>Public-domain sources and project outputs can be published through this work. Open access publications are a key output of this project wherever possible. This project is committed to open science practices.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="related">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="num">05 · Related</p>
-        <h2>Elsewhere in the programme</h2>
-      </div>
-      <div class="related reveal">
-        <a href="https://vector-lab-tools.github.io"><b>Vector Lab</b><span>Research instruments for reading the vector medium.</span><span class="url">vector-lab-tools.github.io</span></a>
-        <a href="https://critical-code-studies.github.io"><b>Critical Code Studies</b><span>Tools and benches for reading code as cultural text.</span><span class="url">critical-code-studies.github.io</span></a>
-      </div>
+  <section id="related" class="wrap" aria-labelledby="related-head">
+    <div class="section-bar"><h2 id="related-head">Elsewhere in the programme</h2><span>Related</span></div>
+    <div class="briefs two">
+      <div><h3><a href="https://vector-lab-tools.github.io">Vector Lab</a></h3><p>Research instruments for reading the vector medium.</p></div>
+      <div><h3><a href="https://critical-code-studies.github.io">Critical Code Studies</a></h3><p>Tools and benches for reading code as cultural text.</p></div>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Vector Humanities is a research lab directed by <a href="https://github.com/dmberry">David M. Berry</a> (University of Sussex).</p>
-    <p><a href="https://doi.org/10.5281/zenodo.23764808">doi:10.5281/zenodo.23764808</a> · <a href="https://github.com/vector-humanities">github.com/vector-humanities</a></p>
-  </div>
+<footer class="site-footer wrap">
+  <p>Vector Humanities is a research lab directed by <a href="https://github.com/dmberry">David M. Berry</a> (University of Sussex).</p>
+  <p><a href="https://doi.org/10.5281/zenodo.23764808">doi:10.5281/zenodo.23764808</a>&ensp;<a href="https://github.com/vector-humanities">github.com/vector-humanities</a></p>
 </footer>
 
 <script>
   (function () {
-    var root = document.documentElement;
+    var root = document.documentElement, btn = document.querySelector('.theme-toggle');
     function current() {
       var a = root.getAttribute('data-theme');
       if (a) return a;
       return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
-    document.querySelector('.theme-toggle').addEventListener('click', function () {
+    function label() { btn.textContent = current() === 'dark' ? 'Light' : 'Dark'; }
+    btn.addEventListener('click', function () {
       var next = current() === 'dark' ? 'light' : 'dark';
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('vh-theme', next); } catch (e) {}
+      label();
       document.dispatchEvent(new Event('vh-theme'));
     });
-    if (window.matchMedia) {
-      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
-        document.dispatchEvent(new Event('vh-theme'));
-      });
-    }
-    var els = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (es) {
-        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, { rootMargin: '0px 0px -8% 0px' });
-      els.forEach(function (el) { io.observe(el); });
-    } else {
-      els.forEach(function (el) { el.classList.add('in'); });
-    }
+    if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', label);
+    label();
   })();
 </script>
-<script src="assets/intarsia.js"></script>
+<script src="assets/solid.js?v=1"></script>
 </body>
 </html>
