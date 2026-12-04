@@ -104,10 +104,11 @@ figcaption { font: 13px/1.4 var(--sans); color: var(--grey); margin-top: 6px; }
 .top-story .print img { aspect-ratio: 4 / 3; }
 .top-story .print.tall img { aspect-ratio: 7 / 5; }
 
-.stories { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 0; }
-.story { padding: 22px 28px 28px; border-bottom: 1px solid var(--rule); border-left: 1px solid var(--rule); }
-.story:nth-child(3n + 1) { border-left: 0; padding-left: 0; }
-.story:nth-child(3n) { padding-right: 0; }
+.stories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 56px; }
+.story { position: relative; padding: 22px 0 28px; border-bottom: 1px solid var(--rule); }
+/* the rules between columns sit in the gap, so every column, and every picture, has the same width */
+.story::before { content: ""; position: absolute; top: 0; bottom: 0; left: -28px; border-left: 1px solid var(--rule); }
+.story:nth-child(3n + 1)::before { display: none; }
 
 .print { margin: 0 0 12px; }
 .print a { display: block; }
@@ -139,10 +140,11 @@ figcaption { font: 13px/1.4 var(--sans); color: var(--grey); margin-top: 6px; }
   .front { grid-template-columns: 1fr; }
   .side { border-left: 0; padding-left: 0; margin-top: 18px; max-width: 720px; }
   .note { margin-top: 0; }
-  .stories { grid-template-columns: repeat(2, 1fr); }
-  .story:nth-child(n) { border-left: 1px solid var(--rule); padding: 22px 24px 26px; }
-  .story:nth-child(2n + 1) { border-left: 0; padding-left: 0; }
-  .story:nth-child(2n) { padding-right: 0; }
+  .stories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stories { column-gap: 48px; }
+  .story::before { left: -24px; }
+  .story:nth-child(n)::before { display: block; }
+  .story:nth-child(2n + 1)::before { display: none; }
   .methods, .briefs { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 720px) {
@@ -161,7 +163,7 @@ figcaption { font: 13px/1.4 var(--sans); color: var(--grey); margin-top: 6px; }
   .top-story.flip .print { order: -1; }
   .top-story h3 { font-size: 30px; }
   .stories, .methods, .briefs, .briefs.two { grid-template-columns: 1fr; }
-  .story:nth-child(n) { border-left: 0; padding: 22px 0 26px; }
+  .story:nth-child(n)::before { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
